@@ -1,0 +1,2 @@
+# HOOD-CUSTOMS-SCRIPT
+Жопа
